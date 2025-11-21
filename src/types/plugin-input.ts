@@ -9,8 +9,9 @@ import { StaticDecode, Type as T } from "@sinclair/typebox";
  */
 export const pluginSettingsSchema = T.Object(
   {
-    configurableResponse: T.String({ default: "Hello, world!" }),
-    customStringsUrl: T.Optional(T.String()),
+    evmPrivateEncrypted: T.String(),
+    bungeeApiKey: T.Optional(T.String()),
+    maxSlippage: T.Number({ default: 1 }),
   },
   { default: {} }
 );

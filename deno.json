@@ -1,0 +1,10 @@
+{
+  "nodeModulesDir": true,
+  "compilerOptions": {
+    "allowJs": true,
+    "lib": ["deno.window", "deno.unstable"],
+    "strict": true
+  },
+  "imports": {},
+  "unstable": ["node"]
+}

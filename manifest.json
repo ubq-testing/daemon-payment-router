@@ -1,23 +1,11 @@
 {
-  "name": "ts-template",
-  "description": "ts-template for UbiquityOS plugins.",
+  "name": "daemon-payment-router",
+  "description": "On-demand cross-chain bridging via Bungee Exchange",
+  "ubiquity:listeners": ["issue_comment.created"],
   "commands": {
-    "hello": {
-      "ubiquity:example": "/hello argument",
-      "description": "Hello command with an argument."
-    }
-  },
-  "configuration": {
-    "default": {},
-    "type": "object",
-    "properties": {
-      "configurableResponse": {
-        "default": "Hello, world!",
-        "type": "string"
-      },
-      "customStringsUrl": {
-        "type": "string"
-      }
+    "bridge": {
+      "ubiquity:example": "/bridge base USDC [optionalAddress]",
+      "description": "Bridge tokens cross-chain: /bridge <chain> <tokenToReceive> [optionalAddress]"
     }
   }
 }
