@@ -5,6 +5,9 @@
   "useGitignore": true,
   "language": "en",
   "words": [
+    "Numberish",
+    "checksummed",
+    "viem",
     "Nektos",
     "dataurl",
     "devpool",
